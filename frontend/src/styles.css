@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:            #fffaf8;
+  --bg-card:       #FFFFFF;
+  --bg-subtle:     #c8ddf8;
+  --border:        #a5a7ce;
+  --border-bright: #142c48;
+  --accent:        #294b71;
+  --accent-dim:    rgba(58, 104, 232, 0.1);
+  --accent-glow:   rgba(58, 90, 232, 0.2);
+  --warn:          #142c48;
+  --danger:        #DC2626;
+  --success:       #16A34A;
+  --text-primary:  #1C1410;
+  --text-secondary:#4e556b;
+  --text-dim:      #4e556b;
+  --font-display:  'Newsreader', Georgia, serif;
+  --font-body:     'Plus Jakarta Sans', sans-serif;
+  --radius-sm:     8px;
+  --radius-md:     14px;
+  --radius-lg:     20px;
+  --transition:    all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --shadow-sm:     0 1px 4px rgba(28,20,16,0.06);
+  --shadow-md:     0 4px 20px rgba(28,20,16,0.08);
+}
+
+html, body {
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
